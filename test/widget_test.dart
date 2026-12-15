@@ -46,6 +46,10 @@ void main() {
     );
     expect(find.text('Catalogue'), findsOneWidget);
 
+    await tester.binding.setSurfaceSize(const Size(700, 900));
+    await tester.pump();
+    expect(tester.takeException(), isNull);
+
     await tester.binding.setSurfaceSize(const Size(1200, 900));
     await tester.pump();
     expect(tester.takeException(), isNull);

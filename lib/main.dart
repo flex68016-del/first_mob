@@ -284,7 +284,7 @@ class _ProductCatalogScreenState extends State<ProductCatalogScreen> {
                         crossAxisCount: isWide ? 2 : 1,
                         crossAxisSpacing: 14,
                         mainAxisSpacing: 14,
-                        childAspectRatio: isWide ? 3.05 : 2.15,
+                        childAspectRatio: isWide ? 2.05 : 2.15,
                       ),
                       itemBuilder: (context, index) {
                         return ProductCard(
